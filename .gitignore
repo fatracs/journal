@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# OS
+.DS_Store
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+**/xcuserdata/
+*.xcuserdatad/
+Journal/**/*.ipa
+*.hmap
